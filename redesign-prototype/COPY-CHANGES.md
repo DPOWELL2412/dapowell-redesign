@@ -15,17 +15,17 @@ Section 8 lists home copy as title, description, headline, intro, case study car
 
 The prototype order is:
 
-1. Masthead
-2. Headline, intro, three proof rows, primary links
-3. Four case studies as a numbered contents list
-4. How I work: The Five Bars (summary)
-5. Predictability and Figma adoption as tables, plus scale facts
-6. Systems built, grouped by employer
-7. Career ledger table
+1. Quiet name and role, then inline text links
+2. Living headline, intro, experience, and three short proof lines
+3. Case studies as a quiet index
+4. Expandable Five Bars
+5. Expandable predictability and Figma figures, plus scale
+6. Expandable systems built
+7. Expandable career
 8. Samantha Best quote
 9. Full closing line and contact links
 
-Why: Direction A leads with results, then the work, then the method. Career now sits with the rest of the proof, before the quote and close.
+Why: the first screen stays calm and scannable. Longer proof sits behind native disclosures, in the same spirit as a quiet personal site. The disclosures work with JavaScript disabled.
 
 ## Home: kept as written
 
@@ -44,33 +44,34 @@ Why: Direction A leads with results, then the work, then the method. Career now 
 
 ## Home: changed
 
-- Masthead role line is now "Design Operations Manager, J.P. Morgan Chase". The updated site used "Design Operations Manager · Essex, UK". Essex remains in the footer. The employer is named in full, as Section 4 requires.
-- Experience line "18 years in design, 13 in Design Ops." is on the home page under the intro. The updated site showed it as a hero pill. The wording is the Section 4 form.
-- Year ranges use "to" instead of an en dash: "2013 to now", "2022 to now", "2021 to 2022", "2013 to 2021", "2012 to 2013", "2008 to 2012". Abbreviated years "2021 – 22" and "2013 – 21" are written in full.
-- Predictability is a table with From and To columns, captioned "Predictability across 4 programmes, Q1 to Q3 2024". The updated chart note said "where it started in Q1". The prototype note says the on-time and forecast figures start from Q1 2024, which fixes the Section 7 loose end.
-- Figma adoption is a table, not a three-slide pager.
-- Scale facts are a plain list. The 1,500-dot chart and its radio controls are gone.
-- Case studies are a numbered contents list. "Read the story →" is dropped. The adoption title is the working link. The other three titles stay visible, with the live route noted, because those pages are not in this prototype.
-- "How I work: The Five Bars" is a short ruled summary on the home page, drawn from the `/system/` copy in Section 8. Each bar keeps its name, one-line definition, and one result. The full method page is linked as route `/system/` and is not built here.
-- VS Code + GitHub Copilot label is now "every designer uses both". The Section 8 / updated-site label "every designer in the function uses both" was the long pop-up string flagged in Section 7. The fact is the same.
-- Closing line is the full approved sentence: "Want to compare notes on running design at scale? Get in touch." The updated home contact tile stopped at "Want to compare notes on running design at scale?"
-- Contact labels are "Email me", "Download CV", and "LinkedIn". The updated site used "LinkedIn ↗".
-- Primary links sit with the first-screen proof, and again at the close.
+- Masthead role line is "Design Operations Manager, J.P. Morgan Chase". The updated site used "Design Operations Manager · Essex, UK". Essex remains in the footer.
+- Experience line "18 years in design, 13 in Design Ops." sits under the intro.
+- First-screen proof lines are shortened for scanning: "£160k saved in year one", "74 to 92% on-time milestones", and "3 months to AI tool approval". The fuller Section 8 wording stays in the case studies and disclosures: Figma rollout to 1,500+ people, on-time milestones across 4 programmes, Q1 to Q3 2024, and 3 months from first request to approval, for every designer.
+- Year ranges use "to" instead of an en dash.
+- Case studies are a quiet index. Each item keeps the title, client, theme, result, and question. The adoption title is the working link. The other three titles stay visible, with the live route noted.
+- The Five Bars, predictability and Figma figures, systems built, and career sit in native `<details>` disclosures. The summary lines are "Expand and read The Five Bars", "Expand and read predictability and Figma figures", "Expand and read systems built, 2013 to now", and "Expand and read the career".
+- Predictability remains a semantic table, without boxed borders. The note says the on-time and forecast figures start from Q1 2024.
+- Career is a quiet list rather than a hover ledger. Every summary stays in the disclosure.
+- VS Code + GitHub Copilot label is "every designer uses both".
+- Closing line is the full approved sentence: "Want to compare notes on running design at scale? Get in touch."
+- Contact labels are "Email me", "Download CV", and "LinkedIn".
+- A quiet "Watch the line again" control appears only after the headline animation, and only when motion is allowed.
 
 ## Home: dropped
 
 These items are interface or decoration on the updated site, not Section 8 facts:
 
-- Stickers, "Stick a fact", "Click anywhere to stick a fact", "Tap to stick a fact", and the fake Daniel / You cursors
-- Bento tile labels such as "0→1 to enterprise" and "1 dot = 1 market, office, person or user"
-- Predictability Q1 2024 / Q3 2024 toggle, bars, and the large swapping numeral
-- Systems built hover/tap bars, legend, and "Hover a bar for what it was and what it changed."
-- Career "Hover a row" / "Tap a row" gating. Every career summary is visible in the table.
+- Stickers, "Stick a fact", and the fake Daniel / You cursors
+- Bento tile labels and the 1,500-dot chart
+- Predictability Q1 / Q3 toggle and decorative bars
+- Systems built hover/tap bars
+- Career hover gating
 - Footer line "From 0→1 to enterprise"
-- Header pills Work, How I work, CV, Email me, replaced by the Direction A Menu and in-page links
-- Umami event attributes (analytics is not installed)
+- Header pills, and the later boxed Menu button
+- Numbered section badges and heavy rules from the first prototype pass
+- Umami event attributes
 
-No Section 8 home fact was dropped. Hover-only and tap-only detail is now ordinary HTML.
+No Section 8 home fact was dropped.
 
 ## Adoption case study: kept as written
 
@@ -86,15 +87,16 @@ No Section 8 home fact was dropped. Hover-only and tap-only detail is now ordina
 ## Adoption case study: changed
 
 - "J.P. Morgan Chase · 2022 – now" is now "J.P. Morgan Chase · 2022 to now".
-- Back link reads "Back to home" and returns to the prototype home page. The updated site used "← Work" to `/#work`.
-- The three figures are a ruled strip with the Section 8 labels "Usage, year one", "Onboarding time and cost", and "Support tickets".
-- A generic champions-model diagram is added: Self-serve docs and playbook, 80 Champions across 5 regions, 1,500+ users supported in local time zones. It uses only Section 8 facts. It is not a bank screenshot.
-- "Next story" to `/work/zero-to-one/` is omitted, because that page is not in this prototype. The home contents list still names that case study and its route.
+- Back link reads "← Daniel Powell" and returns to the prototype home page.
+- The three figures sit unboxed, with the Section 8 labels "Usage, year one", "Onboarding time and cost", and "Support tickets".
+- The champions model is a thin vertical line diagram: Self-serve docs and playbook, 80 Champions across 5 regions, 1,500+ users supported in local time zones.
+- "Next story" to `/work/zero-to-one/` is omitted, because that page is not in this prototype.
 
 ## Adoption case study: dropped
 
 - Coloured story band, italic accent on "use it", and "LinkedIn ↗"
 - Next-story pager
+- Boxed diagram frames and numbered section badges from the first prototype pass
 
 ## Rules checked in the prototype copy
 
