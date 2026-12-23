@@ -1,0 +1,17 @@
+# Daniel Powell
+
+> Design Operations Manager at J.P. Morgan with a graphic design background. 18 years in design, 13 in design operations: planning, tooling and AI adoption, from 0→1 to enterprise. Based in Essex, UK.
+
+My work is the operating model behind a design team: the tools, the planning cadence, and how work gets from intake to delivery. In a bank, that has meant getting new design and AI tools through governance, then measuring whether people actually use them.
+
+## Case studies
+- [Making 4 programmes predictable](https://dapowell.co.uk/work/planning/): How do you make delivery predictable across 4 design programmes?
+- [Rolling Figma out to 1,500+ people, and getting them to use it](https://dapowell.co.uk/work/adoption/): How do you get 1,500+ people to actually use Figma?
+- [Building design operations from zero](https://dapowell.co.uk/work/zero-to-one/): How do you set up design operations from nothing, across 6 markets?
+- [Bringing AI tools to designers in a regulated enterprise](https://dapowell.co.uk/work/ai-in-regulated-orgs/): How do you get AI tools approved for designers in a regulated bank?
+
+## More
+- [How I work: the Five Bars](https://dapowell.co.uk/system/)
+- [CV](https://dapowell.co.uk/cv/) ([PDF](https://dapowell.co.uk/cv.pdf))
+- [LinkedIn](https://www.linkedin.com/in/daniel-powell)
+- Email: powell.daniel@icloud.com

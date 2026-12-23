@@ -1,0 +1,5 @@
+# Everyone welcome, AI crawlers included
+User-agent: *
+Allow: /
+
+Sitemap: https://dapowell.co.uk/sitemap.xml
