@@ -4,7 +4,6 @@
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
   var line = document.querySelector(".living-line");
-  var replay = document.querySelector(".replay");
   if (!line) return;
 
   var source = line.querySelector(".living-source");
@@ -31,7 +30,6 @@
     span.className = "living-source";
     span.textContent = full;
     line.appendChild(span);
-    if (replay) replay.hidden = true;
   }
 
   function delayFor(ch, next) {
@@ -54,7 +52,6 @@
     line.classList.remove("is-playing");
     line.classList.add("is-blinking", "is-ready");
     placeCursor(glyphs.length - 1);
-    if (replay) replay.hidden = false;
     timer = window.setTimeout(function () {
       line.classList.remove("is-blinking");
       line.classList.add("is-done");
@@ -97,20 +94,9 @@
 
     line.appendChild(cursor);
     placeCursor(-1);
-    if (replay) replay.hidden = true;
     timer = window.setTimeout(function () {
       step(0);
     }, 420);
-  }
-
-  line.addEventListener("click", function () {
-    play();
-  });
-
-  if (replay) {
-    replay.addEventListener("click", function () {
-      play();
-    });
   }
 
   if (typeof reduce.addEventListener === "function") {

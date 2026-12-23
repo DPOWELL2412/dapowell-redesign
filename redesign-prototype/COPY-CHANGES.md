@@ -55,7 +55,7 @@ Why: the first screen stays calm and scannable. Longer proof sits behind native 
 - VS Code + GitHub Copilot label is "every designer uses both".
 - Closing line is the full approved sentence: "Want to compare notes on running design at scale? Get in touch."
 - Contact labels are "Email me", "Download CV", and "LinkedIn".
-- A quiet "Watch the line again" control appears only after the headline animation, and only when motion is allowed.
+- The headline reveals once on load. There is no replay control.
 
 ## Home: dropped
 
@@ -87,7 +87,7 @@ No Section 8 home fact was dropped.
 ## Adoption case study: changed
 
 - "J.P. Morgan Chase · 2022 – now" is now "J.P. Morgan Chase · 2022 to now".
-- Back link reads "← Daniel Powell" and returns to the prototype home page.
+- Back link reads "← Daniel Powell" and returns to the prototype home page. The nav keeps Case studies, Download CV, and Email me, without a second Home link.
 - The three figures sit unboxed, with the Section 8 labels "Usage, year one", "Onboarding time and cost", and "Support tickets".
 - The champions model is a thin vertical line diagram: Self-serve docs and playbook, 80 Champions across 5 regions, 1,500+ users supported in local time zones.
 - "Next story" to `/work/zero-to-one/` is omitted, because that page is not in this prototype.

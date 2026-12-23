@@ -139,7 +139,6 @@ a:hover {
 .figure-d,
 .quote figcaption,
 .site-footer,
-.replay,
 summary,
 table,
 .model-label,
@@ -271,30 +270,8 @@ table,
   }
 }
 
-.replay-row {
-  min-height: 1.6em;
-  margin-top: 10px;
-}
-
-.replay {
-  appearance: none;
-  border: 0;
-  background: none;
-  padding: 0;
-  color: var(--muted);
-  font-size: 0.84375rem;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.22em;
-  cursor: pointer;
-}
-
-.replay:hover {
-  color: var(--ink);
-}
-
 .intro {
-  margin-top: 28px;
+  margin-top: 22px;
   max-width: 38rem;
 }
 
