@@ -1,108 +1,70 @@
 # Deliverable 5: copy changes
 
-This list covers every copy item changed, reordered, or dropped in `redesign-prototype/` compared with `README.md` Section 8 and the updated (not live) site in `updated-site-not-live/`. Facts and numbers are unchanged. The prototype builds the home page and the adoption case study only.
+This list covers every copy item changed, reordered, or dropped in `redesign-prototype/` compared with `README.md` Section 8 and the updated (not live) site in `updated-site-not-live/`. Facts and numbers are unchanged.
 
-## Scope of this prototype
+## Scope
 
-- Built: `/` and `/work/adoption/`.
-- Noted, not built: `/work/planning/`, `/work/zero-to-one/`, `/work/ai-in-regulated-orgs/`, `/system/`, `/cv/`.
-- Download CV points at `cv.pdf` in this folder, copied from `Daniel-Powell-CV.pdf` so the prototype works as static files. The source PDF was not modified.
-- `/cv/` as an HTML page is not in this prototype. The CV remains available as a PDF download, which Section 4 requires.
+The prototype is now the full static site:
 
-## Home: structure and order
+- `/`
+- `/work/`
+- `/work/planning/`
+- `/work/adoption/`
+- `/work/zero-to-one/`
+- `/work/ai-in-regulated-orgs/`
+- `/system/`
+- `/cv/`
+- `/cv.pdf`, copied from `Daniel-Powell-CV.pdf`. The source PDF was not modified.
 
-Section 8 lists home copy as title, description, headline, intro, case study cards, scale, predictability, Figma adoption, systems built, career, quote, and closing line. The updated home page order is hero, case studies, scale, predictability, systems, adoption, contact, quote, career.
+## Shared changes
 
-The prototype order is:
-
-1. Quiet name and role, then inline text links
-2. Living headline, intro, experience, and three short proof lines
-3. Case studies as a quiet index
-4. Expandable Five Bars
-5. Expandable predictability and Figma figures, plus scale
-6. Expandable systems built
-7. Expandable career
-8. Samantha Best quote
-9. Full closing line and contact links
-
-Why: the first screen stays calm and scannable. Longer proof sits behind native disclosures, in the same spirit as a quiet personal site. The disclosures work with JavaScript disabled.
-
-## Home: kept as written
-
-- Browser title
-- Search description, with one cut: "Case studies, method and CV" became "Case studies, method, CV" so the description stays under 160 characters
-- Headline: I build the systems large design teams run on.
-- Intro: Planning, tooling and AI adoption for design teams, from digital ventures to global banks. Now at J.P. Morgan Chase. Graphic designer by training.
-- All four case study clients, themes, numbers, titles, and questions
-- Scale facts: 6 markets (Pizza Hut), 80+ offices (BCG), 450+ trained (BCG), 1,500+ people (J.P. Morgan Chase)
-- Predictability figures: 74% to 92%, up to 25% to ±4%, 18% to under 5%
-- Figma adoption figures: +75%, −50%, −40%, with 80 champions
-- Systems built items and figures, except the one shortened label noted below
-- Career employers, scales, roles, and summaries
-- Quote: "One of the most effective partners I've worked with." Samantha Best, Figma (now Sierra)
-- Contact email, LinkedIn URL, and CV download
-
-## Home: changed
-
-- Masthead role line is "Design Operations Manager, J.P. Morgan Chase". The updated site used "Design Operations Manager · Essex, UK". Essex remains in the footer.
-- Experience line "18 years in design, 13 in Design Ops." sits under the intro.
-- First-screen proof lines are shortened for scanning: "£160k saved in year one", "74 to 92% on-time milestones", and "3 months to AI tool approval". The fuller Section 8 wording stays in the case studies and disclosures: Figma rollout to 1,500+ people, on-time milestones across 4 programmes, Q1 to Q3 2024, and 3 months from first request to approval, for every designer.
-- Year ranges use "to" instead of an en dash.
-- Case studies are a quiet index. Each item keeps the title, client, theme, result, and question. The adoption title is the working link. The other three titles stay visible, with the live route noted.
-- The Five Bars, predictability and Figma figures, systems built, and career sit in native `<details>` disclosures. The summary lines are "Expand and read The Five Bars", "Expand and read predictability and Figma figures", "Expand and read systems built, 2013 to now", and "Expand and read the career".
-- Predictability remains a semantic table, without boxed borders. The note says the on-time and forecast figures start from Q1 2024.
-- Career is a quiet list rather than a hover ledger. Every summary stays in the disclosure.
-- VS Code + GitHub Copilot label is "every designer uses both".
+- Year ranges and dates use "to" instead of an en dash.
+- Contact labels are "Email me", "Download CV", and "LinkedIn". The updated site used "LinkedIn ↗".
 - Closing line is the full approved sentence: "Want to compare notes on running design at scale? Get in touch."
-- Contact labels are "Email me", "Download CV", and "LinkedIn".
+- Inner pages use "← Daniel Powell" as the only link back home. Case study pages also have previous and next links.
+- Placeholder notes that a page was not built are gone.
+- Footer line "From 0→1 to enterprise" is dropped.
+- Coloured bands, italic accent words, numbered pills, and "Next story" labels from the updated site are dropped. The facts stay.
+
+## Home
+
+- Search description: "Case studies, method and CV" became "Case studies, method, CV" so it stays under 160 characters.
+- Masthead role is "Design Operations Manager, J.P. Morgan Chase". Essex stays in the footer.
+- First-screen proof lines are shortened for scanning. The fuller Section 8 wording stays on the case studies and in the disclosures.
+- Case studies are a quiet index, and every title now links to its page.
+- The Five Bars, predictability and Figma figures, systems built, and career sit in native disclosures. "Read the Five Bars" links to `/system/`.
+- VS Code + GitHub Copilot label is "every designer uses both".
 - The headline reveals once on load. There is no replay control.
+- Stickers, charts, hover bars, and the boxed Menu are dropped. No Section 8 home fact was dropped.
 
-## Home: dropped
+## Case studies
 
-These items are interface or decoration on the updated site, not Section 8 facts:
+- Planning, adoption, zero to one, and AI keep the Section 8 titles, questions, intros, figures, and section copy.
+- Planning adds one CV fact that Section 8 lists on the CV, not in the case study: the Monday.com tracker cut status reporting time by 30%.
+- Zero to one adds two CV facts: 4 of 6 markets ran the cadence in full, and design review turnaround fell 15%.
+- Zero to one also has a short BCG section using Section 8 systems and CV facts: 80+ offices, response −30%, 500+ operators, cost −20%, 2,000+ downloads, 100+ Figma rollout, work 25% faster, 450+ trained. The updated case study page itself is Pizza Hut only.
+- Adoption keeps the champions diagram, redrawn as a thin line model.
+- `/work/` is a case studies index, so that address no longer 403s.
 
-- Stickers, "Stick a fact", and the fake Daniel / You cursors
-- Bento tile labels and the 1,500-dot chart
-- Predictability Q1 / Q3 toggle and decorative bars
-- Systems built hover/tap bars
-- Career hover gating
-- Footer line "From 0→1 to enterprise"
-- Header pills, and the later boxed Menu button
-- Numbered section badges and heavy rules from the first prototype pass
-- Umami event attributes
+## How I work
 
-No Section 8 home fact was dropped.
+- The Five Bars page keeps the Section 8 copy, including "When it's missing" and "What I put in place".
+- "3.5 wks" is written "3.5 weeks".
+- Planning and adoption bars link to their case studies.
 
-## Adoption case study: kept as written
+## CV
 
-- Browser title
-- Search description
-- Title: Rolling Figma out to 1,500+ people, and getting them to use it
-- Question, intro, and the three headline figures +75%, −50%, −40%
-- Metadata: Adoption · Tooling · Measurement
-- Complexity, What I did, The system, What changed, Outcome, including every sentence and number
-- Samantha Best quote
-- Closing line and the three contact links
+- Search description is shortened to stay under 160 characters: "CV of Daniel Powell, Design Operations Manager at J.P. Morgan Chase. 18 years in design, 13 in Design Ops. PDF download."
+- The J.P. Morgan Chase title is "Design Operations Manager". "Studio & Tooling" is left off, because Section 4 says not to name the bank's internal business units.
+- Experience, quote, side projects, skills, education, and interests otherwise follow Section 8.
+- Plannery stays "A native iPhone planner app." SwiftUI is not mentioned.
 
-## Adoption case study: changed
-
-- "J.P. Morgan Chase · 2022 – now" is now "J.P. Morgan Chase · 2022 to now".
-- Back link reads "← Daniel Powell" and returns to the prototype home page. The nav keeps Case studies, Download CV, and Email me, without a second Home link.
-- The three figures sit unboxed, with the Section 8 labels "Usage, year one", "Onboarding time and cost", and "Support tickets".
-- The champions model is a thin vertical line diagram: Self-serve docs and playbook, 80 Champions across 5 regions, 1,500+ users supported in local time zones.
-- "Next story" to `/work/zero-to-one/` is omitted, because that page is not in this prototype.
-
-## Adoption case study: dropped
-
-- Coloured story band, italic accent on "use it", and "LinkedIn ↗"
-- Next-story pager
-- Boxed diagram frames and numbered section badges from the first prototype pass
-
-## Rules checked in the prototype copy
+## Rules checked
 
 - British English, first person
 - No em dashes in visible copy
 - None of: passionate, thrilled, delighted, synergy, spearheaded, leveraged, orchestrated
-- J.P. Morgan Chase role uses manage / run. The only "leading" lines kept from Section 8 are the BCG career summary and "Co-leading the Claude Code pilot"
+- J.P. Morgan Chase role uses manage / run. Kept from Section 8: BCG "Led" and "leading", and "Co-leading the Claude Code pilot"
 - No SwiftUI, no phone number, no availability line
 - Experience stays "18 years in design, 13 in Design Ops"
+- Only quote: Samantha Best, Figma (now Sierra)
