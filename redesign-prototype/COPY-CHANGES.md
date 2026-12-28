@@ -32,6 +32,7 @@ The prototype is now the full static site:
 - Masthead role is "Design Operations Manager, J.P. Morgan Chase". Essex stays in the footer.
 - First-screen proof lines are shortened for scanning. The fuller Section 8 wording stays on the case studies and in the disclosures.
 - Case studies are a quiet index, and every title now links to its page.
+- Homepage `#work` uses a small "Case studies" eyebrow, numbered rows, and one scan metric per row: "74→92% on-time", "+75% usage", "30% faster onboarding", and "3 months to approval". The numbers match Section 8. The question lines are left off the homepage rows. `/work/` uses the same row pattern.
 - The Five Bars, predictability and Figma figures, systems built, and career sit in native disclosures. "Read the Five Bars" links to `/system/`.
 - VS Code + GitHub Copilot label is "every designer uses both".
 - The headline reveals once on load. There is no replay control.
