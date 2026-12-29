@@ -188,7 +188,7 @@ table,
 }
 
 .opening {
-  margin-bottom: 72px;
+  margin-bottom: 36px;
 }
 
 .living-line {
@@ -279,21 +279,12 @@ table,
   margin-top: 14px;
 }
 
-.proof {
-  list-style: none;
-  padding: 0;
-  margin-top: 36px;
-}
-
-.proof li {
-  font-family: var(--serif);
-  font-size: 1.2rem;
-  line-height: 1.45;
-  padding: 7px 0;
-}
-
 .block {
   margin-top: 64px;
+}
+
+#work {
+  margin-top: 32px;
 }
 
 h2 {
@@ -326,11 +317,11 @@ h3 {
 
 h2.eyebrow {
   font-family: var(--mono);
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   font-weight: 500;
   line-height: 1.4;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--muted);
   margin-bottom: 8px;
 }
