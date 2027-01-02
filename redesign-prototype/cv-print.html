@@ -37,7 +37,7 @@
 
     @page {
       size: A4;
-      margin: 12mm 14mm;
+      margin: 0;
     }
 
     * { box-sizing: border-box; }
@@ -49,6 +49,14 @@
       font-family: "Newsreader", serif;
       font-size: 10pt;
       line-height: 1.32;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      padding: 12mm 14mm;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
     }
 
     h1, h2, h3, p, ul, figure, blockquote { margin: 0; }
@@ -80,8 +88,9 @@
       margin: 10px 0 6px;
     }
 
-    .cv-role { margin-top: 8px; break-inside: avoid; }
+    .cv-role { margin-top: 8px; break-inside: avoid; page-break-inside: avoid; }
     h2 + .cv-role { margin-top: 0; }
+    li, h2, h3, .meta { break-inside: avoid; page-break-inside: avoid; }
 
     .cv-role h3 {
       font-family: "Newsreader", serif;
