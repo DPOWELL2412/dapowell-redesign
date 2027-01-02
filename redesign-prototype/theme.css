@@ -45,19 +45,23 @@ html[data-theme="light"] {
   display: none;
 }
 
+html.js .site-nav {
+  align-items: baseline;
+}
+
 html.js .theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
-  margin: 0;
-  padding: 0;
+  display: inline;
+  appearance: none;
+  -webkit-appearance: none;
+  margin: -3px 0;
+  padding: 3px 0;
   border: 0;
   background: none;
   color: var(--ink);
-  font-family: var(--mono);
-  font-size: 0.875rem;
-  font-weight: 400;
-  line-height: 1.4;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  vertical-align: baseline;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
@@ -67,6 +71,18 @@ html.js .theme-toggle {
 
 html.js .theme-toggle:hover {
   text-decoration-color: var(--ink);
+}
+
+@media (max-width: 26.5rem) {
+  .masthead {
+    position: relative;
+  }
+
+  html.js .theme-toggle {
+    position: absolute;
+    top: 2px;
+    right: 0;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
