@@ -65,10 +65,33 @@
   width: min(100%, 16rem);
 }
 
-.arc-wrap svg {
+.arc-wrap svg,
+.change-bar {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.change-bar {
+  width: min(100%, 16rem);
+}
+
+.markets {
+  display: flex;
+  gap: 10px;
+}
+
+.markets span {
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink);
+  background: transparent;
+}
+
+.markets span.on {
+  background: var(--accent);
+  border-color: var(--accent);
 }
 
 @media (min-width: 900px) {
@@ -86,7 +109,7 @@
   .poster-num {
     font-size: clamp(6.5rem, 10vw, 8.5rem);
   }
-  .units, .arc-wrap {
+  .units, .arc-wrap, .change-bar {
     width: min(100%, 20rem);
   }
 }

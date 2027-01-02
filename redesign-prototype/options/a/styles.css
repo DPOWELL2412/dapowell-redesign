@@ -66,17 +66,15 @@ h2.slide-label {
 @media (min-width: 900px) {
   html { scroll-snap-type: y proximity; }
   .slide {
-    min-height: 72vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     scroll-snap-align: start;
     padding: 64px 0;
   }
-  #work .slide:first-of-type {
-    min-height: 0;
-    justify-content: flex-start;
-    padding-top: 32px;
+  #work .slide {
+    min-height: 78vh;
   }
   .hero-num {
     font-size: clamp(7.5rem, 12vw, 9.5rem);
