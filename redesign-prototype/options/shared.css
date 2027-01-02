@@ -1,0 +1,36 @@
+/* Shared option layout. Prose stays in the reading column. Visuals may break out. */
+
+:root {
+  --accent: #C43C34;
+}
+
+.page.wide {
+  width: min(100% - (var(--side) * 2), 72rem);
+}
+
+.reading {
+  max-width: 40rem;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.option-kicker {
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}

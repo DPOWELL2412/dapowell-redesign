@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var stored = null;
+      try { stored = localStorage.getItem("theme"); } catch (error) {}
+      var dark = stored === "dark" || (stored !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <title>Daniel Powell · Design Operations Manager · design tooling and AI adoption</title>
+  <meta name="description" content="Daniel Powell, Design Operations Manager at J.P. Morgan Chase. Design tooling and AI adoption. 18 years in design, 13 in Design Ops. Case studies, method, CV.">
+  <meta name="theme-color" content="#FCFCFB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://dapowell.co.uk/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daniel Powell · Design Operations Manager · design tooling and AI adoption">
+  <meta property="og:description" content="Daniel Powell, Design Operations Manager at J.P. Morgan Chase. Design tooling and AI adoption. 18 years in design, 13 in Design Ops. Case studies, method, CV.">
+  <meta property="og:url" content="https://dapowell.co.uk/">
+  <meta property="og:image" content="https://dapowell.co.uk/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./theme.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Daniel Powell",
+    "jobTitle": "Design Operations Manager",
+    "description": "Design Operations Manager working on design tooling and AI adoption. 18 years in design, 13 in Design Ops.",
+    "worksFor": { "@type": "Organization", "name": "J.P. Morgan Chase" },
+    "address": { "@type": "PostalAddress", "addressRegion": "Essex", "addressCountry": "GB" },
+    "email": "mailto:powell.daniel@icloud.com",
+    "url": "https://dapowell.co.uk",
+    "sameAs": ["https://www.linkedin.com/in/daniel-powell"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#headline">Skip to content</a>
+
+  <div class="page">
+    <header class="masthead">
+      <p class="identity">
+        <a class="identity-name" href="./index.html">Daniel Powell</a>
+        <span class="identity-role">Design Operations Manager, J.P. Morgan Chase</span>
+      </p>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="./work/index.html">Case studies</a>
+        <a href="./system/index.html">How I work</a>
+        <a href="./cv/index.html">CV</a>
+        <a href="mailto:powell.daniel@icloud.com">Email me</a>
+        <button type="button" class="theme-toggle" aria-pressed="false">Dark</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="opening" aria-labelledby="headline">
+        <h1 id="headline" class="living-line" tabindex="-1">I build the systems large design teams run on.</h1>
+        <p class="intro">Planning, tooling and AI adoption for design teams, from digital ventures to global banks. Now at J.P. Morgan Chase. Graphic designer by training.</p>
+        <p class="meta">18 years in design, 13 in Design Ops. £160k saved in year one.</p>
+      </section>
+
+      <section class="block" id="work" aria-labelledby="work-heading">
+        <h2 id="work-heading" class="eyebrow">Case studies</h2>
+        <ul class="index-list work-index">
+          <li>
+            <a class="index-row" href="./work/ai-in-regulated-orgs/index.html">
+              <span class="index-num">01</span>
+              <span class="index-copy">
+                <span class="index-title">Bringing AI tools to designers in a regulated enterprise</span>
+                <span class="index-meta">J.P. Morgan Chase · AI adoption</span>
+                <span class="index-metric">3 months to approval <span aria-hidden="true">→</span></span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="index-row" href="./work/planning/index.html">
+              <span class="index-num">02</span>
+              <span class="index-copy">
+                <span class="index-title">Making 4 programmes predictable</span>
+                <span class="index-meta">J.P. Morgan Chase · Planning</span>
+                <span class="index-metric">74→92% on-time <span aria-hidden="true">→</span></span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="index-row" href="./work/adoption/index.html">
+              <span class="index-num">03</span>
+              <span class="index-copy">
+                <span class="index-title">Rolling Figma out to 1,500+ people, and getting them to use it</span>
+                <span class="index-meta">J.P. Morgan Chase · Adoption</span>
+                <span class="index-metric">£160k saved in year one <span aria-hidden="true">→</span></span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="index-row" href="./work/zero-to-one/index.html">
+              <span class="index-num">04</span>
+              <span class="index-copy">
+                <span class="index-title">Building design operations from zero</span>
+                <span class="index-meta">Pizza Hut Digital Ventures · 0→1</span>
+                <span class="index-metric">30% faster onboarding <span aria-hidden="true">→</span></span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="block quote-block" aria-labelledby="quote-heading">
+        <h2 id="quote-heading" class="visually-hidden">Said of me</h2>
+        <figure class="quote">
+          <blockquote>
+            <p>“One of the most effective partners I've worked with.”</p>
+          </blockquote>
+          <figcaption>Samantha Best, Figma (now Sierra)</figcaption>
+        </figure>
+      </section>
+
+      <section class="block" id="career" aria-labelledby="career-heading">
+        <h2 id="career-heading" class="eyebrow">Career</h2>
+        <ul class="plain-list career-list">
+          <li>
+            <span class="item-name">J.P. Morgan Chase</span>
+            <span class="index-meta">2022 to now · Enterprise · Design Operations Manager</span>
+            Planning, tooling and AI adoption for a global design function.
+          </li>
+          <li>
+            <span class="item-name">Pizza Hut</span>
+            <span class="index-meta">2021 to 2022 · 0→1 · Design Operations Lead</span>
+            Design operations from scratch: one operating model and shared standards for every market.
+          </li>
+          <li>
+            <span class="item-name">BCG</span>
+            <span class="index-meta">2013 to 2021 · Global · Global Brand &amp; Design Operations Lead</span>
+            8 years, from visual services to leading a central design team for offices worldwide.
+          </li>
+        </ul>
+        <p class="more"><a href="./cv/index.html">Earlier roles are on the CV</a></p>
+      </section>
+
+      <section class="block close" aria-labelledby="close-heading">
+        <h2 id="close-heading">Want to compare notes on running design at scale? Get in touch.</h2>
+        <p class="close-links">
+          <a href="mailto:powell.daniel@icloud.com">Email me</a>
+          <a href="./cv.pdf" download>Download CV</a>
+          <a href="https://www.linkedin.com/in/daniel-powell">LinkedIn</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Daniel Powell · Essex, UK</p>
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
