@@ -71,6 +71,8 @@ The prototype is now the full static site:
 - Homepage lower half shows the quote, then a short career list. Systems built, the results tables, and the Five Bars summary are no longer repeated on the homepage.
 - CV job titles lead each role. The PDF matches the web CV.
 - The homepage headline is visible immediately.
+- "Download CV" is removed from the site nav. The CV page and the closing contact block still link to `cv.pdf`.
+- Three case study directions are published under `/options/` for review. They do not replace the current pages.
 
 ## Rules checked
 
