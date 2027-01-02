@@ -73,6 +73,7 @@ The prototype is now the full static site:
 - The homepage headline is visible immediately.
 - "Download CV" is removed from the site nav. The CV page and the closing contact block still link to `cv.pdf`.
 - Three case study directions are published under `/options/` for review. They do not replace the current pages.
+- The real pages follow the system colour scheme, with a text toggle for light and dark. The CV PDF stays light. `/options/` is unchanged.
 
 ## Rules checked
 

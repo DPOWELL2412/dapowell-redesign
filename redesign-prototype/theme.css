@@ -1,0 +1,77 @@
+/* Dark theme for the real pages. Options do not load this file. */
+
+:root {
+  color-scheme: light dark;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+}
+
+html[data-theme="dark"],
+html:not([data-theme]) {
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    --paper: #141413;
+    --ink: #EDEBE6;
+    --muted: #A09D96;
+    --underline: #A09D96;
+    --hairline: rgba(237, 235, 230, 0.10);
+    color-scheme: dark;
+  }
+}
+
+html[data-theme="dark"] {
+  --paper: #141413;
+  --ink: #EDEBE6;
+  --muted: #A09D96;
+  --underline: #A09D96;
+  --hairline: rgba(237, 235, 230, 0.10);
+  color-scheme: dark;
+}
+
+html[data-theme="light"] {
+  --paper: #FCFCFB;
+  --ink: #141413;
+  --muted: #63615C;
+  --underline: #63615C;
+  --hairline: rgba(20, 20, 19, 0.10);
+}
+
+.theme-toggle {
+  display: none;
+}
+
+html.js .theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--underline);
+  cursor: pointer;
+}
+
+html.js .theme-toggle:hover {
+  text-decoration-color: var(--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.theme-animate,
+  html.theme-animate body {
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+}

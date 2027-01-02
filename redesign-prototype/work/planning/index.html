@@ -3,9 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var stored = null;
+      try { stored = localStorage.getItem("theme"); } catch (error) {}
+      var dark = stored === "dark" || (stored !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      document.documentElement.classList.add("js");
+    })();
+  </script>
   <title>Making 4 programmes predictable · Daniel Powell</title>
   <meta name="description" content="How do you make delivery predictable across 4 design programmes? In Q1 2024, 74% of major milestones landed on time, and forecasts could be out by up to 25%.">
-  <meta name="theme-color" content="#FCFCFB">
+  <meta name="theme-color" content="#FCFCFB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://dapowell.co.uk/work/planning/">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Making 4 programmes predictable · Daniel Powell">
@@ -20,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../styles.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="../../theme.css">
 </head>
 <body class="page-story">
   <a class="skip" href="#story-title">Skip to content</a>
@@ -32,6 +43,7 @@
         <a href="../../system/index.html">How I work</a>
         <a href="../../cv/index.html">CV</a>
         <a href="mailto:powell.daniel@icloud.com">Email me</a>
+        <button type="button" class="theme-toggle" aria-pressed="false">Dark</button>
       </nav>
     </header>
     <main id="main">

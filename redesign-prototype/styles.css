@@ -5,6 +5,7 @@
   --ink: #141413;
   --muted: #63615C;
   --underline: #63615C;
+  --hairline: rgba(20, 20, 19, 0.10);
   --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
   --mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   --measure: 40rem;
@@ -277,11 +278,11 @@ h2.eyebrow {
 }
 
 .work-index li {
-  border-top: 1px solid rgba(20, 20, 19, 0.10);
+  border-top: 1px solid var(--hairline);
 }
 
 .work-index li:last-child {
-  border-bottom: 1px solid rgba(20, 20, 19, 0.10);
+  border-bottom: 1px solid var(--hairline);
 }
 
 .index-row {
